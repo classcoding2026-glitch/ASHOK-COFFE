@@ -1,0 +1,319 @@
+
+/* GENERAL STYLING */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f5f5f5;
+}
+
+/* HEADER */
+header {
+    background: #002868;
+    color: white;
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 5px solid #bf0a30;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: white;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #bf0a30;
+    background: white;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+/* HERO */
+.hero {
+    min-height: 500px;
+    background: linear-gradient(
+        rgba(0, 20, 60, 0.65),
+        rgba(0, 20, 60, 0.65)
+    ),
+    url("https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=1600")
+    center/cover no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 30px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero h2 {
+    color: #ffcccb;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    background: #bf0a30;
+    color: white;
+    text-decoration: none;
+    padding: 15px 25px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    color: #002868;
+    transform: scale(1.1);
+}
+
+/* ABOUT */
+.about {
+    padding: 60px 10%;
+    text-align: center;
+}
+
+.about h2,
+.menu h2,
+.prices h2,
+.login h2,
+.contact h2 {
+    color: #002868;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.about p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* MENU */
+.menu {
+    padding: 60px 5%;
+    text-align: center;
+    background: white;
+}
+
+.coffee-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.coffee-card {
+    background: white;
+    width: 250px;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    transition: 0.4s;
+}
+
+.coffee-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.coffee-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: 0.4s;
+}
+
+.coffee-card img:hover {
+    transform: scale(1.05);
+}
+
+.coffee-card h3 {
+    margin: 15px 0;
+    color: #002868;
+}
+
+.coffee-card p {
+    margin-bottom: 12px;
+}
+
+.coffee-card h4 {
+    color: #bf0a30;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+button {
+    background: #bf0a30;
+    color: white;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #002868;
+    transform: scale(1.08);
+}
+
+/* PRICE TABLE */
+.prices {
+    padding: 60px 10%;
+    text-align: center;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+th {
+    background: #002868;
+    color: white;
+}
+
+th, td {
+    padding: 18px;
+    border: 1px solid #ddd;
+}
+
+tr:hover {
+    background: #ffe5e9;
+}
+
+/* LOGIN */
+.login {
+    padding: 60px 20px;
+    background: #e8edf5;
+    text-align: center;
+}
+
+form {
+    max-width: 400px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    margin: 12px 0;
+    border: 1px solid #aaa;
+    border-radius: 7px;
+    outline: none;
+}
+
+input:focus {
+    border: 2px solid #002868;
+}
+
+/* SOCIAL MEDIA */
+.contact {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.contact p {
+    margin-bottom: 25px;
+}
+
+.social-links a {
+    display: inline-block;
+    background: #002868;
+    color: white;
+    padding: 12px 20px;
+    margin: 8px;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    background: #bf0a30;
+    transform: translateY(-5px);
+}
+
+/* FOOTER */
+footer {
+    background: #002868;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    border-top: 6px solid #bf0a30;
+}
+
+footer h3 {
+    margin-bottom: 12px;
+    font-size: 25px;
+}
+
+footer p {
+    margin: 8px;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .coffee-card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .prices {
+        padding: 40px 10px;
+        overflow-x: auto;
+    }
+}
